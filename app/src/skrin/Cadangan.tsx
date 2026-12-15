@@ -98,7 +98,7 @@ export default function Cadangan({ data, tetapan, ralat, memuat, muatSemula, pil
         ) : (
           <Text style={st.pitaPTeks}>
             🔔 Beli: {keadaanP.beliRingkas ?? 'tiada dijadualkan'}
-            {'\n'}🔔 Jual: {keadaanP.jualRingkas ?? `tiada (dihantar ${fmtJam(tetapan.peringatan.masaJual)} jika untung ≥ +${tetapan.peringatan.ambangR}R atau hari terakhir)`}
+            {'\n'}🔔 Jual: {keadaanP.jualRingkas ?? `menunggu data (ringkasan ${fmtJam(tetapan.peringatan.masaJual)})`}
           </Text>
         )}
       </Pressable>

@@ -1,4 +1,4 @@
-# BursaEdge v3.2 — Analisa Bursa Malaysia (Android + iOS)
+# BursaEdge v3.3 — Analisa Bursa Malaysia (Android + iOS)
 
 Enjin analisa yang berjalan **sendiri setiap hari bekerja** di GitHub Actions, menyenaraikan
 **Top 10 Bullish** dan **Top 10 Bearish** bagi tiga jenis pedagang, belajar daripada ketepatan
@@ -65,22 +65,38 @@ Pegangan maksimum: Harian 2, Mingguan 15, Bulanan 42 hari dagangan.
   pelan cadangan (atau pelan berasaskan ATR). App memaklumkan apabila harga tutup mencapai sasaran,
   henti rugi atau tempoh pegangan tamat. Pilihan disimpan dalam telefon sahaja.
 
-## Peringatan beli & jual (v3.2)
+## Hari Ini: Top 5 beli & Top 5 jual (v3.3)
 
-Peringatan dijadualkan dalam telefon pada masa tepat (waktu Malaysia), walaupun app ditutup:
+Tab pertama **Hari Ini** menjawab satu soalan: apa yang patut saya beli dan jual sekarang?
 
-- **Beli — 9:15 pg** (boleh ubah): senarai cadangan BELI sesi itu dengan zon masuk, henti rugi dan
-  sasaran; juga saham yang patut dijual kerana sasaran/henti rugi dicapai pada tutup semalam.
-  Jika data analisa tiba selepas 9:15 pg, peringatan dihantar sebaik data diterima (sebelum 4 ptg).
-- **Jual — 4:30 ptg** (boleh ubah), sebelum dagangan berterusan tamat 4:45 ptg: dihantar apabila
-  saham yang dipantau **untung ≥ +1R**, menyentuh sasaran atau henti rugi, atau berada pada
-  **hari terakhir tempoh pegangan**.
+- **Top 5 BELI**, disusun ikut urgensi dengan label **HARI INI / ESOK / LUSA**. Calon ialah cadangan
+  BELI enjin (Gred A/B/C) dan saham bullish teratas (keyakinan ≥ 50) setiap horizon. Isyarat yang
+  belum lulus syarat cadangan ditanda **Isyarat ranking** dan diundur satu sesi untuk pengesahan harga.
+  Setiap kad menunjukkan zon beli, henti rugi, sasaran, anggaran untung/rugi bersih dan sebabnya.
+- **Top 5 JUAL**, disusun ikut urgensi: pegangan dalam Pilihan Saya dan cadangan lepas yang masih
+  terbuka (henti rugi/sasaran disentuh, hari terakhir, untung ≥ ambang, isyarat bertukar bearish),
+  kemudian saham ELAK/bearish ("Jika dipegang").
+- Jika enjin menggantung cadangan BELI kerana rekod lemah, kotak amaran menunjukkan kadar menang
+  sebenar supaya isyarat dibaca dengan berhati-hati.
+- Kesegaran data dipaparkan: tarikh harga tutup yang digunakan, dan amaran jika analisa terkini belum tiba.
+
+## Ringkasan pagi & petang (v3.3)
+
+Dijadualkan dalam telefon pada masa tepat (waktu Malaysia), walaupun app ditutup. Notifikasi
+tempatan, tanpa pelayan push. Menekan notifikasi membuka tab Hari Ini.
+
+- **8:30 pg — Ringkasan pagi** (boleh ubah 8:00–9:00): Top 5 beli dan saham yang perlu dijual hari
+  ini, berdasarkan analisa terkini (tarikh harga tutup dinyatakan). Jika analisa baharu tiba selepas
+  8:30 pg, ringkasan dihantar semula sebaik data diterima (sebelum 4 ptg).
+- **4:30 ptg — Ringkasan jual** (boleh ubah), sebelum dagangan berterusan tamat 4:45 ptg: dihantar
+  setiap hari dagangan, dengan saham yang perlu dijual segera di atas, menggunakan harga langsung
+  terakhir yang diambil.
 - **Amaran serta-merta** apabila harga langsung mencapai ambang untung (sekali sehari setiap saham).
-- Skop: semua cadangan BELI, hanya horizon yang rekodnya purata ≥ +1R (⭐), atau Pilihan Saya sahaja.
+- Butang **Uji peringatan** dan **Uji ringkasan petang** dalam Tetapan menghantar contoh dalam 1 minit.
 
 Harga langsung diambil terus dari Yahoo Finance oleh telefon (lewat ±15 minit) setiap kali semakan
 latar belakang berjalan (±30 minit, tidak dijamin oleh Android) atau app dibuka. Tanpa harga
-langsung, peringatan menggunakan harga tutup terakhir. Cuti umum Bursa tidak dikenali — peringatan
+langsung, ringkasan menggunakan harga tutup terakhir. Cuti umum Bursa tidak dikenali — ringkasan
 tetap dihantar pada hari bekerja.
 
 ## Anggaran untung/rugi bersih (kos moomoo)

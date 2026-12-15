@@ -31,8 +31,9 @@ export const TETAPAN_ASAS: Tetapan = {
   maklumSemasaPemantauan: false,
   repo: extra.dataRepo ?? '',
   cawangan: extra.cawangan || 'main',
-  peringatan: { aktif: true, skop: 'semua', horizon: ['harian', 'mingguan', 'musiman'], masaBeli: '09:15', masaJual: '16:30', ambangR: 1, penggera: true },
+  peringatan: { aktif: true, skop: 'semua', horizon: ['harian', 'mingguan', 'musiman'], masaBeli: '08:30', masaJual: '16:30', ambangR: 1, penggera: true },
   kos: { modal: 5000, komisenPeratus: 0.03, yuranPlatform: 3, komisenPercuma: false },
+  versiTetapan: 2,
 };
 
 async function bacaJson<T>(kunci: string, lalai: T): Promise<T> {
@@ -53,6 +54,11 @@ export async function bacaTetapan(): Promise<Tetapan> {
     kos: { ...TETAPAN_ASAS.kos, ...(t.kos ?? {}) },
   };
   if (!gabung.repo && extra.dataRepo) gabung.repo = extra.dataRepo;
+  // v3.3: ringkasan pagi dipindah dari 9:15 pg (lalai lama) ke 8:30 pg — sebelum pasaran dibuka
+  if ((t.versiTetapan ?? 1) < 2) {
+    if (gabung.peringatan.masaBeli === '09:15') gabung.peringatan.masaBeli = '08:30';
+    gabung.versiTetapan = 2;
+  }
   return gabung;
 }
 
@@ -107,6 +113,7 @@ export interface KeadaanPeringatan {
   beliDimaklum: string[]; // tarikh data yang peringatan belinya dijadual/dihantar
   beliUntuk?: string; // sesi (tarikh) peringatan beli terakhir dijadual
   beliRingkas?: string;
+  beliTarikhData?: string; // tarikh data yang digunakan dalam ringkasan pagi terakhir
   jualUntuk?: string;
   jualRingkas?: string;
   amaran?: { tarikh: string; kunci: string[] };

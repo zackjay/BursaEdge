@@ -91,7 +91,11 @@ for n in 1 2 3; do b=$(cari_sekali "Wait"); [ -n "$b" ] && { adb shell input tap
 langkah 01-mula 5
 tekan_teks "Seterusnya"; langkah 02-tempoh 4
 tekan_teks "Seterusnya"; langkah 03-repo 4
-tekan_teks "Mula tanpa notifikasi"; langkah 04-cadangan 25
+tekan_teks "Mula tanpa notifikasi"; langkah 04a-hariini 25
+tatal_bawah; langkah 04b-hariini-beli 2
+tatal_bawah; tatal_bawah; langkah 04c-hariini-jual 2
+tatal_bawah; tatal_bawah; langkah 04d-hariini-akhir 2
+tekan_teks "Cadangan" tiada; langkah 04-cadangan 5
 tatal_bawah; langkah 05-cadangan-bawah 2
 tatal_atas; tatal_atas
 tekan_teks "Mingguan" tiada; langkah 06-cadangan-mingguan 3
@@ -134,14 +138,18 @@ tekan_teks "Tetapan" tiada; langkah 24-tetapan 3
 # Peringatan: kad tetapan, jadual sebenar (dumpsys alarm) dan penghantaran peringatan ujian
 tekan_teks "Ingatkan masa beli & jual"; langkah 25-peringatan 2
 tekan_teks "Uji peringatan (tiba dalam 1 minit)" && { sleep 2; adb exec-out screencap -p > ujian-log/26-uji-dijadual.png; tekan_teks "OK" tiada; }
+sleep 2; tekan_teks "Uji ringkasan petang" && { sleep 2; tekan_teks "OK" tiada; }
 adb shell dumpsys alarm | grep -B2 -A12 "$PAKEJ" | head -120 > ujian-log/alarm.txt 2>&1
 adb shell dumpsys notification --noredact 2>/dev/null | grep -A3 "NotificationChannel{mId='peringatan'" | head -8 >> ujian-log/alarm.txt
 tekan_teks "Modal bagi setiap dagangan"; langkah 27-kos 2
 adb shell input keyevent 3; sleep 75
 adb shell cmd statusbar expand-notifications; sleep 3
 adb exec-out screencap -p > ujian-log/28-notifikasi-ujian.png
-adb shell dumpsys notification --noredact 2>/dev/null | grep -E "android.title|android.text|android.bigText" | head -12 > ujian-log/notifikasi.txt
-adb shell cmd statusbar collapse; ke_depan
+adb shell dumpsys notification --noredact 2>/dev/null | grep -E "android.title|android.text|android.bigText" | head -30 > ujian-log/notifikasi.txt
+adb shell cmd statusbar collapse
+# Tekan notifikasi membuka tab Hari Ini
+adb shell monkey -p "$PAKEJ" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 3
+tekan_teks "Hari Ini" tiada; langkah 29-hariini-akhir 3
 
 adb logcat -d > ujian-log/logcat-penuh.txt
 grep -E "AndroidRuntime|FATAL|ReactNativeJS|ExceptionsManager|SoLoader|UnsatisfiedLink|Error:|Exception|$PAKEJ" ujian-log/logcat-penuh.txt \
