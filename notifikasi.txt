@@ -1,0 +1,10 @@
+                android.title=String ([UJIAN] BursaEdge · 2 saham perlu dijual esok)
+                android.text=String (Harga tutup Isn 14 Dis (harga langsung belum diterima) — semak harga dalam app
+                android.bigText=String (Harga tutup Isn 14 Dis (harga langsung belum diterima) — semak harga dalam app
+                android.title=String ([UJIAN] BursaEdge · Ringkasan pagi Rab 16 Dis: 5 beli, 2 jual)
+                android.text=String (⚠ Data lama: harga tutup Isn 14 Dis — analisa Sel 15 Dis belum diterima
+                android.bigText=String (⚠ Data lama: harga tutup Isn 14 Dis — analisa Sel 15 Dis belum diterima
+                android.title=String (AT Translated Set 2 keyboard configured)
+                android.text=String (Keyboard layout set to English (US). Tap to change.)
+                android.title=String (Serial console enabled)
+                android.text=String (Performance is impacted. To disable, check bootloader.)

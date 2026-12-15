@@ -1,0 +1,108 @@
+      whenElapsed=+25s829ms maxWhenElapsed=+56s573ms
+      operation=PendingIntent{dddc432: PendingIntentRecord{9dff583 com.google.android.gms/com.google.android.gms.scheduler broadcastIntent}}
+    RTC_WAKEUP #6: Alarm{77ba300 type 0 origWhen 1797330525388 whenElapsed 324931 com.msims.bursaedge}
+      tag=*walarm*:expo.modules.notifications.NOTIFICATION_EVENT
+      type=RTC_WAKEUP origWhen=2026-12-15 10:28:45.388 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+      policyWhenElapsed: requester=+47s430ms app_standby=-12s566ms device_idle=-- battery_saver=--
+      whenElapsed=+47s430ms maxWhenElapsed=+47s430ms
+      Alarm clock:
+        triggerTime=2026-12-15 10:28:45.388
+        showIntent=PendingIntent{d4e9739: PendingIntentRecord{b9ff17e com.msims.bursaedge startActivity}}
+      operation=PendingIntent{42266df: PendingIntentRecord{d77ef2c com.msims.bursaedge broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=301, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    RTC_WAKEUP #7: Alarm{ef86df5 type 0 origWhen 1797330533917 whenElapsed 333460 com.msims.bursaedge}
+      tag=*walarm*:expo.modules.notifications.NOTIFICATION_EVENT
+      type=RTC_WAKEUP origWhen=2026-12-15 10:28:53.917 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+      policyWhenElapsed: requester=+55s959ms app_standby=-4s33ms device_idle=-- battery_saver=--
+      whenElapsed=+55s959ms maxWhenElapsed=+55s959ms
+      Alarm clock:
+        triggerTime=2026-12-15 10:28:53.917
+        showIntent=PendingIntent{1c5a78a: PendingIntentRecord{b9ff17e com.msims.bursaedge startActivity}}
+      operation=PendingIntent{8f091fb: PendingIntentRecord{e0ad218 com.msims.bursaedge broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=301, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    ELAPSED_WAKEUP #8: Alarm{d2ef471 type 2 origWhen 335536 whenElapsed 335536 android}
+      tag=*walarm*:*job.deadline*
+      type=ELAPSED_WAKEUP origWhen=+58s35ms window=+1m18s879ms repeatInterval=0 count=0 flags=0x0
+      policyWhenElapsed: requester=+58s35ms app_standby=-47s136ms device_idle=-- battery_saver=--
+      whenElapsed=+58s35ms maxWhenElapsed=+2m16s914ms
+      listener=android.app.AlarmManager$ListenerWrapper@bdeb256
+    ELAPSED_WAKEUP #9: Alarm{cac52d7 type 2 origWhen 341870 whenElapsed 341870 com.google.android.gms}
+      tag=*walarm*:com.google.android.location.ALARM_WAKEUP_ACTIVITY_DETECTION
+      type=ELAPSED_WAKEUP origWhen=+1m4s369ms window=+30s0ms repeatInterval=0 count=0 flags=0x0
+      policyWhenElapsed: requester=+1m4s369ms app_standby=-59s919ms device_idle=-- battery_saver=-2m50s891ms
+      whenElapsed=+1m4s369ms maxWhenElapsed=+1m34s369ms
+--
+      listener=android.app.AlarmManager$ListenerWrapper@589dec1
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    RTC_WAKEUP #27: Alarm{7d8d666 type 0 origWhen 1797381000000 whenElapsed 50799543 com.msims.bursaedge}
+      tag=*walarm*:expo.modules.notifications.NOTIFICATION_EVENT
+      type=RTC_WAKEUP origWhen=2026-12-16 00:30:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+      policyWhenElapsed: requester=+14h2m2s42ms app_standby=-2m1s262ms device_idle=-- battery_saver=--
+      whenElapsed=+14h2m2s42ms maxWhenElapsed=+14h2m2s42ms
+      Alarm clock:
+        triggerTime=2026-12-16 00:30:00.000
+        showIntent=PendingIntent{18a8da7: PendingIntentRecord{b9ff17e com.msims.bursaedge startActivity}}
+      operation=PendingIntent{5516254: PendingIntentRecord{94a5fd com.msims.bursaedge broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=301, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    ELAPSED #28: Alarm{88bf2f2 type 3 origWhen 64851083 whenElapsed 64851083 android}
+      tag=*alarm*:NetworkTimeUpdateService.POLL
+      type=ELAPSED origWhen=+17h56m13s582ms window=+1h0m0s0ms repeatInterval=0 count=0 flags=0x8
+      policyWhenElapsed: requester=+17h56m13s582ms app_standby=-3m46s412ms device_idle=-- battery_saver=--
+      whenElapsed=+17h56m13s582ms maxWhenElapsed=+18h56m13s582ms
+      listener=android.app.AlarmManager$ListenerWrapper@c85d43
+    ELAPSED_WAKEUP #29: Alarm{68c4fc0 type 2 origWhen 75649199 whenElapsed 75649199 com.google.android.networkstack}
+      tag=*walarm*:DhcpClient.wlan0.REBIND
+      type=ELAPSED_WAKEUP origWhen=+20h56m11s698ms window=0 exactAllowReason=listener repeatInterval=0 count=0 flags=0x9
+      policyWhenElapsed: requester=+20h56m11s698ms app_standby=-3m48s204ms device_idle=-- battery_saver=--
+      whenElapsed=+20h56m11s698ms maxWhenElapsed=+20h56m11s698ms
+      listener=android.os.BinderProxy@88aa4f9
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    RTC_WAKEUP #30: Alarm{2e24c3e type 0 origWhen 1797409800000 whenElapsed 79599543 com.msims.bursaedge}
+      tag=*walarm*:expo.modules.notifications.NOTIFICATION_EVENT
+      type=RTC_WAKEUP origWhen=2026-12-16 08:30:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+      policyWhenElapsed: requester=+22h2m2s42ms app_standby=-2m1s220ms device_idle=-- battery_saver=--
+      whenElapsed=+22h2m2s42ms maxWhenElapsed=+22h2m2s42ms
+      Alarm clock:
+        triggerTime=2026-12-16 08:30:00.000
+        showIntent=PendingIntent{3898a9f: PendingIntentRecord{b9ff17e com.msims.bursaedge startActivity}}
+      operation=PendingIntent{fc6a7ec: PendingIntentRecord{b4797b5 com.msims.bursaedge broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=301, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    ELAPSED #31: Alarm{8b2ee4a type 3 origWhen 86400000 whenElapsed 86400000 com.google.android.gms}
+      tag=*alarm*:com.google.android.gms/.analytics.internal.PlayLogReportingService
+      type=ELAPSED origWhen=+23h55m22s499ms window=+18h0m0s0ms repeatInterval=86400000 count=0 flags=0x0
+      policyWhenElapsed: requester=+23h55m22s499ms app_standby=-59s919ms device_idle=-- battery_saver=-3m8s269ms
+      whenElapsed=+23h55m22s499ms maxWhenElapsed=+1d17h55m22s499ms
+      operation=PendingIntent{631bb: PendingIntentRecord{76c56d8 com.google.android.gms/com.google.android.gms.analytics startService}}
+    ELAPSED_WAKEUP #32: Alarm{ea6fa31 type 2 origWhen 86431152 whenElapsed 86431152 android}
+      tag=*walarm*:AutomaticOnOffKeepaliveTracker
+      type=ELAPSED_WAKEUP origWhen=+23h55m53s651ms window=+1h0m0s0ms repeatInterval=0 count=0 flags=0x8
+      policyWhenElapsed: requester=+23h55m53s651ms app_standby=-3m58s170ms device_idle=-- battery_saver=--
+      whenElapsed=+23h55m53s651ms maxWhenElapsed=+1d0h55m53s651ms
+--
+  Temporary Quota Reserves:
+  
+  Next wake from idle: Alarm{77ba300 type 0 origWhen 1797330525388 whenElapsed 324931 com.msims.bursaedge}
+    tag=*walarm*:expo.modules.notifications.NOTIFICATION_EVENT
+    type=RTC_WAKEUP origWhen=2026-12-15 10:28:45.388 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+    policyWhenElapsed: requester=+47s430ms app_standby=-12s566ms device_idle=-- battery_saver=--
+    whenElapsed=+47s430ms maxWhenElapsed=+47s430ms
+    Alarm clock:
+      triggerTime=2026-12-15 10:28:45.388
+      showIntent=PendingIntent{d4e9739: PendingIntentRecord{b9ff17e com.msims.bursaedge startActivity}}
+    operation=PendingIntent{42266df: PendingIntentRecord{d77ef2c com.msims.bursaedge broadcastIntent}}
+    idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=2, android:broadcast.temporaryAppAllowlistReasonCode=301, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+  
+  Past-due non-wakeup alarms: (none)
+    Number of delayed alarms: 0, total delay time: 0
+    Max delay time: 0, max non-interactive time: 0
+  
+  Broadcast ref count: 0
+  PendingIntent send count: 15
+  PendingIntent finish count: 15
+  Listener send count: 32
+  Listener finish count: 32
+  
+        NotificationChannel{mId='peringatan', mName=Ringkasan beli (pagi) & jual (petang), mDescription=, mImportance=5, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/notification_sound, mLights=false, mLightColor=-11760129, mVibrationPattern=[0, 300, 150, 300, 150, 300], mVibrationEffect=Composed{segments=[Step{amplitude=0.0, frequencyHz=0.0, duration=0}, Step{amplitude=-1.0, frequencyHz=0.0, duration=300}, Step{amplitude=0.0, frequencyHz=0.0, duration=150}, Step{amplitude=-1.0, frequencyHz=0.0, duration=300}, Step{amplitude=0.0, frequencyHz=0.0, duration=150}, Step{amplitude=-1.0, frequencyHz=0.0, duration=300}], repeat=-1}, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=false, mOriginalImp=5, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false, mLastNotificationUpdateTimeMs=0}
+      AppSettings: com.android.internal.emulation.pixel_7a (10052)
+      AppSettings: com.google.android.accessibility.switchaccess (10164)
+      AppSettings: com.android.providers.calendar (10099)
