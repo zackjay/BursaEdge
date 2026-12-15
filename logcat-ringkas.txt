@@ -1,0 +1,250 @@
+12-15 10:27:19.544  6925  6925 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:19.642  6925  6925 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:20.695  6925  6925 D AndroidRuntime: Shutting down VM
+12-15 10:27:24.967  6960  6960 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:24.972  6960  6960 I AndroidRuntime: Using default boot image
+12-15 10:27:24.972  6960  6960 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:25.066  6960  6960 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:26.091  6960  6960 D AndroidRuntime: Shutting down VM
+12-15 10:27:29.052  6979  6979 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:29.057  6979  6979 I AndroidRuntime: Using default boot image
+12-15 10:27:29.057  6979  6979 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:29.145  6979  6979 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:30.168  6979  6979 D AndroidRuntime: Shutting down VM
+12-15 10:27:32.508  7006  7006 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:32.513  7006  7006 I AndroidRuntime: Using default boot image
+12-15 10:27:32.513  7006  7006 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:32.605  7006  7006 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:33.626  7006  7006 D AndroidRuntime: Shutting down VM
+12-15 10:27:35.955  7029  7029 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:35.959  7029  7029 I AndroidRuntime: Using default boot image
+12-15 10:27:35.959  7029  7029 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:36.050  7029  7029 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:37.074  7029  7029 D AndroidRuntime: Shutting down VM
+12-15 10:27:39.413  7052  7052 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:39.417  7052  7052 I AndroidRuntime: Using default boot image
+12-15 10:27:39.417  7052  7052 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:39.509  7052  7052 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:40.535  7052  7052 D AndroidRuntime: Shutting down VM
+12-15 10:27:42.876  7081  7081 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:42.880  7081  7081 I AndroidRuntime: Using default boot image
+12-15 10:27:42.880  7081  7081 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:42.969  7081  7081 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:43.999  7081  7081 D AndroidRuntime: Shutting down VM
+12-15 10:27:44.977  7103  7103 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:44.981  7103  7103 I AndroidRuntime: Using default boot image
+12-15 10:27:44.981  7103  7103 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:45.071  7103  7103 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:46.102  7103  7103 D AndroidRuntime: Shutting down VM
+12-15 10:27:48.442  7126  7126 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:48.447  7126  7126 I AndroidRuntime: Using default boot image
+12-15 10:27:48.447  7126  7126 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:48.536  7126  7126 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:49.564  7126  7126 D AndroidRuntime: Shutting down VM
+12-15 10:27:51.894  7149  7149 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:51.898  7149  7149 I AndroidRuntime: Using default boot image
+12-15 10:27:51.898  7149  7149 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:51.998  7149  7149 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:53.042  7149  7149 D AndroidRuntime: Shutting down VM
+12-15 10:27:55.377  7173  7173 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:55.381  7173  7173 I AndroidRuntime: Using default boot image
+12-15 10:27:55.381  7173  7173 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:55.472  7173  7173 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:56.496  7173  7173 D AndroidRuntime: Shutting down VM
+12-15 10:27:58.880  7196  7196 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:27:58.883  7196  7196 I AndroidRuntime: Using default boot image
+12-15 10:27:58.883  7196  7196 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:27:58.971  7196  7196 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:27:59.997  7196  7196 D AndroidRuntime: Shutting down VM
+12-15 10:28:09.717  7250  7250 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:09.721  7250  7250 I AndroidRuntime: Using default boot image
+12-15 10:28:09.721  7250  7250 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:09.817  7250  7250 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:10.839  7250  7250 D AndroidRuntime: Shutting down VM
+12-15 10:28:10.913  1783  2293 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-15 10:28:16.091  7280  7280 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:16.095  7280  7280 I AndroidRuntime: Using default boot image
+12-15 10:28:16.095  7280  7280 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:16.197  7280  7280 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:17.259  7280  7280 D AndroidRuntime: Shutting down VM
+12-15 10:28:21.523  7314  7314 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:21.528  7314  7314 I AndroidRuntime: Using default boot image
+12-15 10:28:21.528  7314  7314 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:21.629  7314  7314 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:22.676  7314  7314 D AndroidRuntime: Shutting down VM
+12-15 10:28:27.958  7341  7341 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:27.962  7341  7341 I AndroidRuntime: Using default boot image
+12-15 10:28:27.962  7341  7341 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:28.067  7341  7341 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:29.094  7341  7341 D AndroidRuntime: Shutting down VM
+12-15 10:28:36.409  7377  7377 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:36.413  7377  7377 I AndroidRuntime: Using default boot image
+12-15 10:28:36.413  7377  7377 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:36.518  7377  7377 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:37.548  7377  7377 D AndroidRuntime: Shutting down VM
+12-15 10:28:41.828  7407  7407 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:41.832  7407  7407 I AndroidRuntime: Using default boot image
+12-15 10:28:41.832  7407  7407 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:41.933  7407  7407 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:42.962  7407  7407 D AndroidRuntime: Shutting down VM
+12-15 10:28:47.217  7434  7434 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:47.221  7434  7434 I AndroidRuntime: Using default boot image
+12-15 10:28:47.221  7434  7434 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:47.321  7434  7434 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:48.347  7434  7434 D AndroidRuntime: Shutting down VM
+12-15 10:28:50.692  7457  7457 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:50.695  7457  7457 I AndroidRuntime: Using default boot image
+12-15 10:28:50.695  7457  7457 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:50.784  7457  7457 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:51.517  1783  2276 E cr_CronetUrlRequestContext: Exception in upload method
+12-15 10:28:51.812  7457  7457 D AndroidRuntime: Shutting down VM
+12-15 10:28:54.154  7511  7511 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:54.158  7511  7511 I AndroidRuntime: Using default boot image
+12-15 10:28:54.158  7511  7511 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:54.248  7511  7511 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:55.276  7511  7511 D AndroidRuntime: Shutting down VM
+12-15 10:28:57.648  7534  7534 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:28:57.652  7534  7534 I AndroidRuntime: Using default boot image
+12-15 10:28:57.652  7534  7534 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:28:57.745  7534  7534 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:28:58.773  7534  7534 D AndroidRuntime: Shutting down VM
+12-15 10:29:01.111  7558  7558 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:01.115  7558  7558 I AndroidRuntime: Using default boot image
+12-15 10:29:01.115  7558  7558 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:01.217  7558  7558 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:02.245  7558  7558 D AndroidRuntime: Shutting down VM
+12-15 10:29:05.512  7586  7586 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:05.516  7586  7586 I AndroidRuntime: Using default boot image
+12-15 10:29:05.516  7586  7586 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:05.622  7586  7586 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:06.663  7586  7586 D AndroidRuntime: Shutting down VM
+12-15 10:29:06.788  5561  6912 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-15 10:29:09.011  7609  7609 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:09.016  7609  7609 I AndroidRuntime: Using default boot image
+12-15 10:29:09.016  7609  7609 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:09.086  5561  5612 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-15 10:29:09.086  5561  5612 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-15 10:29:09.086  5561  5612 W GLSUser : Caused by: avvw: Parse Proto Exception.
+12-15 10:29:09.132  7609  7609 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:10.157  7609  7609 D AndroidRuntime: Shutting down VM
+12-15 10:29:12.498  7644  7644 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:12.502  7644  7644 I AndroidRuntime: Using default boot image
+12-15 10:29:12.502  7644  7644 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:12.596  7644  7644 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:13.620  7644  7644 D AndroidRuntime: Shutting down VM
+12-15 10:29:15.959  7669  7669 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:15.963  7669  7669 I AndroidRuntime: Using default boot image
+12-15 10:29:15.963  7669  7669 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:16.054  7669  7669 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:17.080  7669  7669 D AndroidRuntime: Shutting down VM
+12-15 10:29:19.416  7692  7692 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:19.420  7692  7692 I AndroidRuntime: Using default boot image
+12-15 10:29:19.420  7692  7692 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:19.514  7692  7692 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:20.539  7692  7692 D AndroidRuntime: Shutting down VM
+12-15 10:29:23.522  7714  7714 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:23.525  7714  7714 I AndroidRuntime: Using default boot image
+12-15 10:29:23.525  7714  7714 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:23.613  7714  7714 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:24.643  7714  7714 D AndroidRuntime: Shutting down VM
+12-15 10:29:26.995  7738  7738 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:27.000  7738  7738 I AndroidRuntime: Using default boot image
+12-15 10:29:27.000  7738  7738 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:27.095  7738  7738 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:28.126  7738  7738 D AndroidRuntime: Shutting down VM
+12-15 10:29:30.503  7763  7763 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:30.507  7763  7763 I AndroidRuntime: Using default boot image
+12-15 10:29:30.507  7763  7763 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:30.598  7763  7763 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:31.623  7763  7763 D AndroidRuntime: Shutting down VM
+12-15 10:29:33.968  7787  7787 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:33.973  7787  7787 I AndroidRuntime: Using default boot image
+12-15 10:29:33.973  7787  7787 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:34.059  7787  7787 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:35.108  7787  7787 D AndroidRuntime: Shutting down VM
+12-15 10:29:37.460  7810  7810 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:37.464  7810  7810 I AndroidRuntime: Using default boot image
+12-15 10:29:37.464  7810  7810 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:37.557  7810  7810 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:38.581  7810  7810 D AndroidRuntime: Shutting down VM
+12-15 10:29:39.606  7834  7834 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:39.611  7834  7834 I AndroidRuntime: Using default boot image
+12-15 10:29:39.611  7834  7834 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:39.700  7834  7834 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:40.721  7834  7834 D AndroidRuntime: Shutting down VM
+12-15 10:29:43.065  7860  7860 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:43.069  7860  7860 I AndroidRuntime: Using default boot image
+12-15 10:29:43.069  7860  7860 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:43.159  7860  7860 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:44.219  7860  7860 D AndroidRuntime: Shutting down VM
+12-15 10:29:46.554  7883  7883 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:46.558  7883  7883 I AndroidRuntime: Using default boot image
+12-15 10:29:46.558  7883  7883 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:46.649  7883  7883 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:47.678  7883  7883 D AndroidRuntime: Shutting down VM
+12-15 10:29:50.032  7907  7907 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:50.036  7907  7907 I AndroidRuntime: Using default boot image
+12-15 10:29:50.036  7907  7907 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:50.124  7907  7907 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:51.150  7907  7907 D AndroidRuntime: Shutting down VM
+12-15 10:29:53.495  7932  7932 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:29:53.499  7932  7932 I AndroidRuntime: Using default boot image
+12-15 10:29:53.499  7932  7932 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:29:53.588  7932  7932 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:29:54.608  7932  7932 D AndroidRuntime: Shutting down VM
+12-15 10:29:57.805   522  1650 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-15 10:29:57.928   837   871 E SingleInstanceRemoteListener: android.os.DeadObjectException
+12-15 10:29:58.055   522   539 V WindowManager:     info={id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e3936c7 Task{c5b69f8 #1 type=home}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=1)/@0x54de9d3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{786dae1 Task{c21e2cc #8 type=standard A=10192:com.msims.bursaedge}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xdd216eb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-15 10:29:58.293  1783  1783 E OverlaySController: android.os.DeadObjectException
+12-15 10:29:58.708   522  1650 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-15 10:29:59.225  1783  2293 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@d71c913)
+12-15 10:29:59.236  1783  2293 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@d71c913)
+12-15 10:29:59.297  1783  1783 W A       : com.google.android.apps.search.googleapp.discover.v.i: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@d71c913)
+12-15 10:29:59.297  1783  1783 W A       : Caused by: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@d71c913)
+12-15 10:30:36.376  1783  2255 E ApplicationPropertiesBu: java.lang.NumberFormatException: For input string: "messages"
+12-15 10:30:36.384  1783  2255 W A       : Exception while fetching versionCode for package[com.google.android.apps.tv.dreamx].
+12-15 10:30:36.384  1783  2255 W A       : android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.tv.dreamx
+12-15 10:30:36.384  1783  2255 W A       : Exception while fetching versionCode for package[com.google.android.apps.tv.launcherx].
+12-15 10:30:36.384  1783  2255 W A       : android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.tv.launcherx
+12-15 10:30:37.654  1783  2217 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-15 10:30:37.750  1783  2241 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-15 10:30:37.913  1783  2255 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-15 10:30:38.096  1783  2255 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-15 10:30:38.177  5669  8034 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-15 10:30:38.177  5669  8034 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-15 10:30:38.177  5669  8034 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-15 10:30:38.177  5669  8034 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-15 10:30:38.177  5669  8034 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-15 10:30:38.177  5669  8034 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 10:30:38.181  5669  8034 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-15 10:30:38.181  5669  8034 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-15 10:30:38.181  5669  8034 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-15 10:30:38.181  5669  8034 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-15 10:30:38.181  5669  8034 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-15 10:30:38.182  5669  8034 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-15 10:30:38.182  5669  8034 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-15 10:30:38.182  5669  8034 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-15 10:30:38.182  5669  8034 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-15 10:30:38.182  5669  8034 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-15 10:31:16.360  8169  8169 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:31:16.367  8169  8169 I AndroidRuntime: Using default boot image
+12-15 10:31:16.370  8169  8169 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:31:16.593  8169  8169 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-15 10:31:16.594  8169  8169 W Monkey  : args: [-p, com.msims.bursaedge, -c, android.intent.category.LAUNCHER, 1]
+12-15 10:31:16.594  8169  8169 W Monkey  :  arg: "com.msims.bursaedge"
+12-15 10:31:16.595  8169  8169 W Monkey  : data="com.msims.bursaedge"
+12-15 10:31:16.621   522  2183 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.msims.bursaedge/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+12-15 10:31:16.622   837   871 V WindowManagerShell: Transition requested: android.os.BinderProxy@2728e87 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.msims.bursaedge/.MainActivity } baseActivity=ComponentInfo{com.msims.bursaedge/com.msims.bursaedge.MainActivity} topActivity=ComponentInfo{com.msims.bursaedge/com.msims.bursaedge.MainActivity} origActivity=null realActivity=ComponentInfo{com.msims.bursaedge/com.msims.bursaedge.MainActivity} numActivities=1 lastActiveTime=381410 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@59e01b4} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{e03c1dd com.msims.bursaedge.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-15 10:31:16.624   837   871 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.msims.bursaedge/com.msims.bursaedge.MainActivity}
+12-15 10:31:16.661  8169  8169 I AndroidRuntime: VM exiting with result code 0.
+12-15 10:31:16.680   522   539 V WindowManager: Sent Transition #10 createdAt=12-15 10:31:16.618 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.msims.bursaedge/.MainActivity } baseActivity=ComponentInfo{com.msims.bursaedge/com.msims.bursaedge.MainActivity} topActivity=ComponentInfo{com.msims.bursaedge/com.msims.bursaedge.MainActivity} origActivity=null realActivity=ComponentInfo{com.msims.bursaedge/com.msims.bursaedge.MainActivity} numActivities=1 lastActiveTime=381410 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{786dae1 Task{c21e2cc #8 type=standard A=10192:com.msims.bursaedge}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{621f006 com.msims.bursaedge.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-15 10:31:16.680   522   539 V WindowManager:     info={id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{786dae1 Task{c21e2cc #8 type=standard A=10192:com.msims.bursaedge}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0xdd216eb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{e3936c7 Task{c5b69f8 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x54de9d3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-15 10:31:17.232   522  2579 I ImeTracker: com.msims.bursaedge:e3544107: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-15 10:31:17.234   522  2579 I ImeTracker: com.msims.bursaedge:e3544107: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-15 10:31:17.285  1550  1550 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.msims.bursaedge fieldId=0 fieldName=null extras=null}, false)
+12-15 10:31:19.834  8189  8189 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 10:31:19.838  8189  8189 I AndroidRuntime: Using default boot image
+12-15 10:31:19.838  8189  8189 I AndroidRuntime: Leaving lock profiling enabled
+12-15 10:31:19.930  8189  8189 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 10:31:20.975  8189  8189 D AndroidRuntime: Shutting down VM
+12-15 10:31:21.043  1783  2276 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2

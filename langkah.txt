@@ -1,0 +1,43 @@
+Skrin 1080x2400 @ 420dpi
+[01-mula] ok
+TIDAK DIJUMPAI: 'Seterusnya'
+[02-tempoh] ok
+TIDAK DIJUMPAI: 'Seterusnya'
+[03-repo] ok
+TIDAK DIJUMPAI: 'Mula tanpa notifikasi'
+[04a-hariini] ok
+[04b-hariini-beli] ok
+[04c-hariini-jual] ok
+[04d-hariini-akhir] ok
+TIDAK DIJUMPAI: 'Cadangan'
+[04-cadangan] ok
+[05-cadangan-bawah] ok
+TIDAK DIJUMPAI: 'Mingguan'
+[06-cadangan-mingguan] ok
+TIDAK DIJUMPAI: 'Bulanan'
+[07-cadangan-bulanan] ok
+TIDAK DIJUMPAI: 'Harian'
+TIDAK DIJUMPAI: 'Graf ›'
+TIDAK DIJUMPAI: 'Pilihan saya · Harian'
+[17-pilihan-saya] ok
+[18-rekod-cadangan] ok
+TIDAK DIJUMPAI: 'Saham'
+[19-saham] ok
+TIDAK DIJUMPAI: '% hari ini'
+[20-saham-susun] ok
+TIDAK DIJUMPAI: 'Ranking'
+[21-ranking] ok
+TIDAK DIJUMPAI: 'Prestasi ›'
+[22-prestasi] ok
+TIDAK DIJUMPAI: 'Penemuan'
+[23-penemuan] ok
+TIDAK DIJUMPAI: 'Tetapan'
+[24-tetapan] ok
+TIDAK DIJUMPAI: 'Ingatkan masa beli & jual'
+[25-peringatan] ok
+TIDAK DIJUMPAI: 'Uji peringatan (tiba dalam 1 minit)'
+TIDAK DIJUMPAI: 'Uji ringkasan petang'
+TIDAK DIJUMPAI: 'Modal bagi setiap dagangan'
+[27-kos] ok
+TIDAK DIJUMPAI: 'Hari Ini'
+[29-hariini-akhir] ok
