@@ -139,6 +139,6 @@ export async function ujiPeringatan(saat = 60, jenis: 'pagi' | 'petang' = 'pagi'
   } else {
     m = mesejPetang(data, kiraTopJual(data, opsyen, pilihan, langsung, bila).senarai, bila);
   }
-  await jadualPada('be-peringatan-uji', bila, `[UJIAN] ${m.tajuk}`, m.badan, t.penggera, 'hariini');
+  await jadualPada(`be-peringatan-uji-${jenis}`, bila, `[UJIAN] ${m.tajuk}`, m.badan, t.penggera, 'hariini');
   return jam;
 }

@@ -495,9 +495,15 @@ export function mesejPetang(data: DataTerkini, jual: ItemJual[], kini: number, m
   if (!jual.length) baris.push('Tiada saham perlu dijual.');
   jual.forEach((j, i) => baris.push(`${i + 1}. ${pendek(j.tarikhJual, kini)} · ${j.nama}: ${j.tindakan}`));
   baris.push('Dagangan berterusan tamat 4:45 ptg; pasaran tutup 5:00 ptg.');
-  const segera = jual.filter((j) => j.urgensi === 0).length;
+  const hariIni = tarikhMYT(kini);
+  const segera = jual.filter((j) => j.urgensi === 0 && j.tarikhJual === hariIni).length;
+  const awal = jual.filter((j) => j.urgensi === 0 && j.tarikhJual > hariIni);
   return {
-    tajuk: segera ? `BursaEdge · ${segera} saham perlu dijual hari ini — sebelum 4:45 ptg` : 'BursaEdge · Ringkasan jual 4:30 ptg',
+    tajuk: segera
+      ? `BursaEdge · ${segera} saham perlu dijual hari ini — sebelum 4:45 ptg`
+      : awal.length
+        ? `BursaEdge · ${awal.length} saham perlu dijual ${pendek(awal[0].tarikhJual, kini).toLowerCase()}`
+        : 'BursaEdge · Ringkasan jual 4:30 ptg',
     badan: baris.join('\n'),
     bilBeli: 0,
     bilJual: jual.length,
