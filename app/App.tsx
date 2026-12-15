@@ -12,6 +12,7 @@ import { kemaskiniPilihan } from './src/pelan';
 import { jadualPeringatan } from './src/peringatan';
 import { semakSekarang, tapisPenemuan } from './src/semak';
 import CadanganSkrin from './src/skrin/Cadangan';
+import HariIni from './src/skrin/HariIni';
 import Mula from './src/skrin/Mula';
 import Penemuan from './src/skrin/Penemuan';
 import Prestasi from './src/skrin/Prestasi';
@@ -21,8 +22,9 @@ import TetapanSkrin from './src/skrin/Tetapan';
 import { bacaCache, bacaKeadaanPeringatan, bacaLangsung, bacaLog, bacaPilihan, bacaTetapan, CacheLangsung, KeadaanPeringatan, simpanKeputusanDimaklum, simpanPilihan, simpanTetapan } from './src/storan';
 import { warna } from './src/tema';
 
-type Tab = 'cadangan' | 'ranking' | 'saham' | 'penemuan' | 'tetapan';
+type Tab = 'hariini' | 'cadangan' | 'ranking' | 'saham' | 'penemuan' | 'tetapan';
 const TAB: { id: Tab; label: string; ikon: string }[] = [
+  { id: 'hariini', label: 'Hari Ini', ikon: '◉' },
   { id: 'cadangan', label: 'Cadangan', ikon: '★' },
   { id: 'ranking', label: 'Ranking', ikon: '▤' },
   { id: 'saham', label: 'Saham', ikon: '≋' },
@@ -37,7 +39,7 @@ function Utama() {
   const [log, setLog] = useState<LogPenemuan[]>([]);
   const [ralat, setRalat] = useState<string | undefined>();
   const [memuat, setMemuat] = useState(false);
-  const [tab, setTab] = useState<Tab>('cadangan');
+  const [tab, setTab] = useState<Tab>('hariini');
   const [pilihan, setPilihan] = useState<PilihanSaya[]>([]);
   const [dibuka, setDibuka] = useState<{ ticker: string; h: Horizon } | null>(null);
   const [prestasiBuka, setPrestasiBuka] = useState(false);
@@ -88,7 +90,7 @@ function Utama() {
       const t = r.notification.request.content.data?.tab;
       const url = r.notification.request.content.data?.url;
       if (t === 'kemaskini' && typeof url === 'string') Linking.openURL(url).catch(() => {});
-      if (t === 'penemuan' || t === 'ranking' || t === 'cadangan' || t === 'saham') setTab(t);
+      if (t === 'hariini' || t === 'penemuan' || t === 'ranking' || t === 'cadangan' || t === 'saham') setTab(t);
       if (t === 'prestasi') setPrestasiBuka(true);
     });
     return () => {
@@ -169,6 +171,22 @@ function Utama() {
         </Pressable>
       ) : null}
       <View style={{ flex: 1 }}>
+        {tab === 'hariini' ? (
+          <HariIni
+            data={data}
+            tetapan={tetapan}
+            ralat={ralat}
+            memuat={memuat}
+            muatSemula={semak}
+            pilihan={pilihan}
+            langsung={langsung}
+            keadaanP={keadaanP}
+            bukaSaham={bukaSaham}
+            tambahPilihan={tambahPilihan}
+            keTetapan={() => setTab('tetapan')}
+            keCadangan={() => setTab('cadangan')}
+          />
+        ) : null}
         {tab === 'cadangan' ? (
           <CadanganSkrin
             data={data}

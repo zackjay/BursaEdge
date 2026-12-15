@@ -186,7 +186,7 @@ export default function Tetapan({ tetapan, data, kemaskini, muatSemula, keadaanP
           <View style={{ flex: 1 }}>
             <Text style={st.teks}>Ingatkan masa beli & jual</Text>
             <Text style={st.nota}>
-              Beli {fmtJam(pr.masaBeli)} (pasaran dibuka 9:00 pg) · Jual {fmtJam(pr.masaJual)} (dagangan berterusan tamat 4:45 ptg, tutup 5:00 ptg)
+              Ringkasan pagi {fmtJam(pr.masaBeli)}: Top 5 beli & jual hari ini (pasaran dibuka 9:00 pg) · Ringkasan petang {fmtJam(pr.masaJual)}: apa yang perlu dijual segera (dagangan berterusan tamat 4:45 ptg)
             </Text>
           </View>
           <Switch
@@ -203,15 +203,15 @@ export default function Tetapan({ tetapan, data, kemaskini, muatSemula, keadaanP
           />
         </View>
         <Text style={[st.nota, { color: warna.teksLemah }]}>
-          Seterusnya — Beli: {keadaanP.beliRingkas ?? 'tiada'} · Jual: {keadaanP.jualRingkas ?? 'tiada'}
+          Seterusnya — Pagi: {keadaanP.beliRingkas ?? 'menunggu data'} · Petang: {keadaanP.jualRingkas ?? 'menunggu data'}
           {keadaanP.langsungInfo ? `\nHarga langsung terakhir: ${keadaanP.langsungInfo}` : ''}
         </Text>
 
-        <Text style={[st.sub, { marginTop: 12 }]}>Peringatan beli untuk</Text>
+        <Text style={[st.sub, { marginTop: 12 }]}>Senarai Top 5 merangkumi</Text>
         <View style={st.cipBaris}>
-          <Cip teks="Semua cadangan BELI" aktif={pr.skop === 'semua'} tekan={() => setPr({ skop: 'semua' })} />
-          <Cip teks="Rekod ≥ +1R sahaja" aktif={pr.skop === 'rekod'} tekan={() => setPr({ skop: 'rekod' })} />
-          <Cip teks="Pilihan Saya sahaja" aktif={pr.skop === 'pilihan'} tekan={() => setPr({ skop: 'pilihan' })} />
+          <Cip teks="Semua saham" aktif={pr.skop === 'semua'} tekan={() => setPr({ skop: 'semua' })} />
+          <Cip teks="Beli: rekod ⭐ sahaja" aktif={pr.skop === 'rekod'} tekan={() => setPr({ skop: 'rekod' })} />
+          <Cip teks="Jual: pegangan saya sahaja" aktif={pr.skop === 'pilihan'} tekan={() => setPr({ skop: 'pilihan' })} />
         </View>
         {data ? (
           <Text style={st.nota}>
@@ -220,7 +220,7 @@ export default function Tetapan({ tetapan, data, kemaskini, muatSemula, keadaanP
               const b = data.horizon?.[h]?.prestasi_cadangan?.beli;
               return `${INFO_HORIZON[h].label} ${b?.n ? `${b.purata_r! > 0 ? '+' : ''}${b.purata_r}R` : '—'}${rekodKuat(data, h) ? ' ⭐' : ''}`;
             }).join(' · ')}
-            . "Rekod ≥ +1R" hanya mengingatkan horizon bertanda ⭐.
+            . "Rekod ⭐" hanya menyenaraikan beli daripada horizon yang rekodnya purata ≥ +1R. "Pegangan saya" menyembunyikan isyarat jual umum.
           </Text>
         ) : null}
         <Text style={st.sub}>Horizon</Text>
@@ -237,13 +237,13 @@ export default function Tetapan({ tetapan, data, kemaskini, muatSemula, keadaanP
             />
           ))}
         </View>
-        <Text style={st.sub}>Masa peringatan beli</Text>
+        <Text style={st.sub}>Masa ringkasan pagi (beli)</Text>
         <View style={st.cipBaris}>
-          {['08:45', '09:00', '09:15', '09:30'].map((m) => (
+          {['08:00', '08:15', '08:30', '08:45', '09:00'].map((m) => (
             <Cip key={m} teks={fmtJam(m)} aktif={pr.masaBeli === m} tekan={() => setPr({ masaBeli: m })} />
           ))}
         </View>
-        <Text style={st.sub}>Masa peringatan jual</Text>
+        <Text style={st.sub}>Masa ringkasan petang (jual)</Text>
         <View style={st.cipBaris}>
           {['16:00', '16:15', '16:30', '16:40'].map((m) => (
             <Cip key={m} teks={fmtJam(m)} aktif={pr.masaJual === m} tekan={() => setPr({ masaJual: m })} />
@@ -256,7 +256,7 @@ export default function Tetapan({ tetapan, data, kemaskini, muatSemula, keadaanP
           ))}
         </View>
         <Text style={st.nota}>
-          Peringatan jual juga dihantar pada hari terakhir tempoh pegangan dan apabila henti rugi atau sasaran disentuh. Harga langsung daripada Yahoo lewat ±15 minit.
+          Ringkasan petang sentiasa dihantar pada hari dagangan, dengan saham yang mencapai henti rugi, sasaran, hari terakhir atau untung ini di atas sekali. Harga langsung daripada Yahoo lewat ±15 minit. Cuti umum belum dikenal pasti.
         </Text>
         <View style={st.baris}>
           <View style={{ flex: 1 }}>
@@ -276,7 +276,21 @@ export default function Tetapan({ tetapan, data, kemaskini, muatSemula, keadaanP
             }
             const jam = await ujiPeringatan(60);
             muatKeadaan();
-            Alert.alert('Dijadualkan', `Peringatan ujian akan tiba pada ${jam}. Anda boleh kunci skrin atau tutup app untuk mengujinya.`);
+            Alert.alert('Dijadualkan', `Ringkasan pagi (ujian) akan tiba pada ${jam}. Anda boleh kunci skrin atau tutup app untuk mengujinya.`);
+          }}
+        />
+        <Butang
+          jenis="kedua"
+          teks="Uji ringkasan petang"
+          tekan={async () => {
+            if (!(await mintaKebenaran())) {
+              setKebenaran(false);
+              Alert.alert('Kebenaran diperlukan', 'Benarkan notifikasi untuk BursaEdge dalam tetapan telefon.');
+              return;
+            }
+            const jam = await ujiPeringatan(60, 'petang');
+            muatKeadaan();
+            Alert.alert('Dijadualkan', `Ringkasan petang (ujian) akan tiba pada ${jam}.`);
           }}
         />
       </Kad>

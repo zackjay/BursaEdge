@@ -273,6 +273,8 @@ export interface Tetapan {
   cawangan: string;
   peringatan: TetapanPeringatan;
   kos: TetapanKos;
+  /** Versi skema tetapan (untuk migrasi lalai lama). */
+  versiTetapan?: number;
 }
 
 export interface TetapanPeringatan {
