@@ -1,0 +1,42 @@
+{
+  "nama": "Mingguan BELI - momentum 10 hari dalam aliran menaik",
+  "ditetapkan_pada": "2027-01-01",
+  "sebab_untung": "Berita dan pembelian institusi di Bursa meresap ke dalam harga secara beransur-ansur, dan ramai pemegang runcit menjual terlalu awal selepas harga naik sedikit. Pembeli menanggung risiko aliran itu berpatah balik.",
+  "siapa_membayar": "Penjual yang mengambil untung awal, dan pembeli institusi yang perlu membeli berperingkat.",
+  "bila_patut_berhenti": "Apabila pasaran mendatar atau berpatah balik dengan kerap, atau apabila syarat lulus di bawah tidak lagi dipenuhi.",
+  "horizon": "mingguan",
+  "pemberat": "asas (config.json), dibekukan; tiada pembelajaran kendiri",
+  "portfolio": {
+    "modal_rm": 25000,
+    "slot": 5,
+    "min_skor": 65,
+    "min_keyakinan": 60,
+    "maks_beli_sehari": 5,
+    "rejim_tambah_keyakinan": 10,
+    "rejim_had": 3,
+    "maks_peratus_nilai_dagangan": 1.0
+  },
+  "kos": {
+    "komisen_peratus": 0.03,
+    "yuran_platform_rm": 3,
+    "penjelasan_peratus": 0.03,
+    "penjelasan_maks_rm": 1000,
+    "setem_rm_setiap_1000": 1,
+    "setem_maks_rm": 1000,
+    "slippage_min_peratus": 0.10,
+    "slippage_tik": 0.5
+  },
+  "tempoh": {
+    "pembangunan": ["2016-01-01", "2022-12-31"],
+    "simpanan": ["2023-01-01", "2026-12-31"]
+  },
+  "syarat_lulus_pada_data_simpanan": {
+    "min_dagangan": 100,
+    "purata_bersih_had_bawah_95_melebihi": 0.0,
+    "cagr_mengatasi_klci": true,
+    "cagr_mengatasi_purata_saham_sama": true,
+    "min_persentil_lawan_pilihan_rawak": 95,
+    "maks_susutan_peratus": 25,
+    "masih_untung_jika_slippage_berganda": true
+  }
+}
