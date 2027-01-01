@@ -5,7 +5,7 @@ import { ActivityIndicator, AppState, Linking, Modal, Platform, Pressable, Style
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import ButiranSaham from './src/ButiranSaham';
 import { DataTerkini, Horizon, LogPenemuan, PilihanSaya, Tetapan } from './src/jenis';
-import { adaVersiBaru, InfoVersi, semakVersi } from './src/kemaskini';
+import { adaVersiBaru, InfoVersi, pautanMuatTurun, semakVersi } from './src/kemaskini';
 import { daftarTugas } from './src/latarBelakang';
 import { sediaSaluran } from './src/notifikasi';
 import { kemaskiniPilihan } from './src/pelan';
@@ -19,7 +19,7 @@ import Prestasi from './src/skrin/Prestasi';
 import Ranking from './src/skrin/Ranking';
 import SahamSkrin from './src/skrin/Saham';
 import TetapanSkrin from './src/skrin/Tetapan';
-import { bacaCache, bacaKeadaanPeringatan, bacaLangsung, bacaLog, bacaPilihan, bacaTetapan, CacheLangsung, KeadaanPeringatan, simpanKeputusanDimaklum, simpanPilihan, simpanTetapan } from './src/storan';
+import { bacaCache, bacaKeadaanPeringatan, bacaLangsung, bacaLog, bacaPilihan, bacaTetapan, bacaToken, CacheLangsung, KeadaanPeringatan, simpanKeputusanDimaklum, simpanPilihan, simpanTetapan } from './src/storan';
 import { warna } from './src/tema';
 
 type Tab = 'hariini' | 'cadangan' | 'ranking' | 'saham' | 'penemuan' | 'tetapan';
@@ -80,7 +80,7 @@ function Utama() {
       sediaSaluran().catch(() => {});
       daftarTugas().catch(() => {});
       if (t.sudahMula) semak();
-      const v = await semakVersi(t.repo);
+      const v = await semakVersi(t.repo, await bacaToken());
       if (adaVersiBaru(v)) setVersiBaru(v);
     })();
     const langganan = AppState.addEventListener('change', (s) => {
@@ -161,7 +161,7 @@ function Utama() {
   return (
     <View style={[st.akar, { paddingTop: inset.top }]}>
       {versiBaru ? (
-        <Pressable onPress={() => Linking.openURL(versiBaru.url).catch(() => {})} style={st.sepanduk} accessibilityRole="button">
+        <Pressable onPress={async () => Linking.openURL(await pautanMuatTurun(versiBaru, tetapan.repo, await bacaToken())).catch(() => {})} style={st.sepanduk} accessibilityRole="button">
           <Text style={st.sepandukTeks}>
             ⬇ Versi baru {versiBaru.versi} tersedia — tekan untuk muat turun & pasang
           </Text>

@@ -3,7 +3,7 @@ import { Alert, Linking, Platform, ScrollView, StyleSheet, Switch, Text, TextInp
 import { jalankanAnalisa, muatData, repoSah } from '../data';
 import { DataTerkini, FasaNotifikasi, Horizon, SEMUA_HORIZON, Sisi, Tetapan as T } from '../jenis';
 import { Butang, Cip, Kad, Tajuk } from '../komponen';
-import { adaVersiBaru, BINA_SEMASA, semakVersi, VERSI_SEMASA } from '../kemaskini';
+import { adaVersiBaru, BINA_SEMASA, pautanMuatTurun, semakVersi, VERSI_SEMASA } from '../kemaskini';
 import { statusLatar } from '../latarBelakang';
 import { hantarUjian, kebenaranAda, mintaKebenaran } from '../notifikasi';
 import { kiraPemantauan } from '../semak';
@@ -410,7 +410,7 @@ export default function Tetapan({ tetapan, data, kemaskini, muatSemula, keadaanP
           secureTextEntry
           style={st.input}
         />
-        <Text style={st.nota}>Token disimpan dalam storan selamat telefon. Fine-grained token: Contents (Read) + Actions (Read & write) untuk repo ini sahaja.</Text>
+        <Text style={st.nota}>Token disimpan dalam storan selamat telefon. Repo private memerlukan token. Guna fine-grained token untuk repo ini sahaja: Contents (Read). Tambah Actions (Read & write) jika mahu butang Jalankan analisa.</Text>
         <View style={{ gap: 8, marginTop: 8 }}>
           <Butang teks={sibuk ? 'Sila tunggu…' : 'Simpan & uji sambungan'} tekan={simpanSumber} lumpuh={sibuk} />
           {adaToken ? <Butang jenis="kedua" teks="Jalankan analisa sekarang" tekan={cetuskan} lumpuh={sibuk} /> : null}
@@ -440,12 +440,13 @@ export default function Tetapan({ tetapan, data, kemaskini, muatSemula, keadaanP
             lumpuh={sibuk}
             tekan={async () => {
               setSibuk(true);
-              const v = await semakVersi(tetapan.repo);
+              const tk = await bacaToken();
+              const v = await semakVersi(tetapan.repo, tk);
               setSibuk(false);
               if (adaVersiBaru(v)) {
                 Alert.alert(`Versi ${v.versi} tersedia`, `Bina #${v.bina}. Muat turun sekarang? Selepas muat turun, buka fail APK untuk memasang.`, [
                   { text: 'Nanti', style: 'cancel' },
-                  { text: 'Muat turun', onPress: () => Linking.openURL(v.url).catch(() => {}) },
+                  { text: 'Muat turun', onPress: async () => Linking.openURL(await pautanMuatTurun(v, tetapan.repo, tk)).catch(() => {}) },
                 ]);
               } else {
                 Alert.alert('Terkini', v ? 'Anda sudah menggunakan versi terbaru.' : 'Tidak dapat menyemak versi sekarang. Cuba lagi kemudian.');

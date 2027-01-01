@@ -1,4 +1,4 @@
-# BursaEdge v3.3 — Analisa Bursa Malaysia (Android + iOS)
+# BursaEdge v3.4 — Analisa Bursa Malaysia (Android + iOS)
 
 Enjin analisa yang berjalan **sendiri setiap hari bekerja** di GitHub Actions, menyenaraikan
 **Top 10 Bullish** dan **Top 10 Bearish** bagi tiga jenis pedagang, belajar daripada ketepatan
@@ -163,12 +163,27 @@ Tetapkan di GitHub → repo → *Settings → Secrets and variables → Actions*
 Variables (pilihan): `NOTIFIKASI_HORIZON` (contoh `harian,mingguan`), `NOTIFIKASI_SISI`
 (`bullish` / `bearish`), `NOTIFIKASI_HAD_KEDUDUKAN` (contoh `5`), `NTFY_SERVER`.
 
-## Repo private?
+## Repo private
 
-Repo **public** paling mudah (app baca data terus, minit Actions percuma). Jika **private**:
-masukkan *fine-grained token* dalam app (Tetapan → Sumber data) dengan akses repo ini sahaja:
-**Contents: Read** dan **Actions: Read & write** (untuk butang "Jalankan analisa sekarang").
-Bina iOS menggunakan minit macOS (dikira 10×) pada repo private.
+Apabila repo ini **private**, app perlukan token untuk membaca data dan versi baharu:
+
+1. GitHub → *Settings → Developer settings → Fine-grained tokens → Generate new token*.
+2. *Repository access*: **Only select repositories** → BursaEdge. *Permissions*: **Contents: Read-only**.
+   Tambah **Actions: Read and write** hanya jika mahu butang "Jalankan analisa sekarang".
+3. Dalam app: *Tetapan → Sumber data (GitHub)* → tampal token → **Simpan & uji sambungan**.
+
+Token ada tarikh luput; jana semula apabila app memaparkan "Token GitHub ditolak".
+Pautan terus dan kod QR di atas hanya berfungsi dalam pelayar yang sudah log masuk GitHub.
+GitHub Actions pada repo private menggunakan kuota minit akaun (bina iOS dikira 10×).
+
+## Ujian balik dan moomoo
+
+- `ujian_balik/LAPORAN.md` — keputusan ujian strategi mingguan dengan kos sebenar. Syarat lulus
+  ditetapkan lebih awal dalam `ujian_balik/strategi_mingguan.json`. Jalankan semula melalui
+  *Actions → Ujian Balik*.
+- `akses_moomoo/` — alat PC untuk melihat akaun dan menghantar pesanan yang anda sahkan sendiri
+  melalui OpenD. Lihat `akses_moomoo/BACA_SAYA.md`.
+- Dalam app, setiap saham ada butang **Buka di moomoo**.
 
 ## Tandatangan APK
 

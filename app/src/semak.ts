@@ -99,9 +99,10 @@ export async function semakSekarang(): Promise<HasilSemakan> {
     // Semak paling kerap sekali setiap 6 jam
     if (Date.now() - (await bacaNombor('be.semak_versi.v1')) > 6 * 3600000) {
       await simpanNombor('be.semak_versi.v1', Date.now());
-      const v = await semakVersi(tetapan.repo);
+      const v = await semakVersi(tetapan.repo, await bacaToken());
       if (adaVersiBaru(v) && v.bina > (await bacaBinaDimaklum())) {
-        await hantarVersiBaru(v.versi, v.bina, v.url);
+        // Pautan sementara repo private cepat luput, jadi notifikasi membuka halaman Releases
+        await hantarVersiBaru(v.versi, v.bina, v.idApk ? v.halaman ?? v.url : v.url);
         await simpanBinaDimaklum(v.bina);
       }
     }

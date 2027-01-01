@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, Alert, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Alert, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { muatCarta } from './data';
 import GrafHarga, { labelMasa } from './GrafHarga';
@@ -186,6 +186,20 @@ export default function ButiranSaham({ ticker, horizonAwal, data, tetapan, pilih
               {julat === 'tahun' || julat === 'maks' ? ' · dilaraskan untuk dividen & pecahan saham' : ''}
               {'\n'}Sentuh & seret pada graf untuk melihat harga.
             </Text>
+          ) : null}
+
+          {saham?.kod ? (
+            <View style={{ marginBottom: 12 }}>
+              <Butang
+                jenis="kedua"
+                teks="Buka di moomoo"
+                tekan={() =>
+                  Linking.openURL(`https://www.moomoo.com/stock/${encodeURIComponent(saham.kod)}-BMS`).catch(() =>
+                    Alert.alert('Tidak dapat dibuka', 'Buka app moomoo dan cari kod ' + saham.kod + '.')
+                  )
+                }
+              />
+            </View>
           ) : null}
 
           <Text style={st.tajuk}>Status analisa</Text>

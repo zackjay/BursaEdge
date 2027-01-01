@@ -11,3 +11,6 @@ keluaran/
 .DS_Store
 carta_keluar/
 .pytest_cache/
+# Tetapan dan rekod dagangan peribadi
+akses_moomoo/tetapan.json
+akses_moomoo/jurnal.csv
