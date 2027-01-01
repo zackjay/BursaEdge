@@ -2,7 +2,7 @@
  "strategi": "Mingguan BELI - momentum 10 hari dalam aliran menaik",
  "sampel": false,
  "sumber": "Yahoo Finance",
- "dijana": "2027-01-01 15:52 MYT",
+ "dijana": "2027-01-01 15:57 MYT",
  "saham": 120,
  "lulus": false,
  "syarat": [
@@ -18,12 +18,12 @@
   },
   {
    "syarat": "Pulangan tahunan mengatasi KLCI",
-   "nilai": -5.8164,
+   "nilai": -5.8158,
    "lulus": false
   },
   {
    "syarat": "Pulangan tahunan mengatasi purata saham yang sama",
-   "nilai": -12.5867,
+   "nilai": -12.5861,
    "lulus": false
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "syarat": "Susutan maksimum tidak melebihi 25%",
-   "nilai": 44.7714,
+   "nilai": 44.7685,
    "lulus": false
   },
   {
@@ -46,19 +46,19 @@
   "dari": "2016-01-04",
   "hingga": "2022-12-30",
   "dagangan": 879,
-  "modal_akhir_rm": 23202.0,
-  "cagr": -1.0626,
+  "modal_akhir_rm": 23205.0,
+  "cagr": -1.0608,
   "cagr_tanpa_kos": 22.8321,
-  "cagr_slippage_berganda": -13.1813,
+  "cagr_slippage_berganda": -13.1782,
   "cagr_klci": -1.4261,
   "cagr_purata_saham": 8.285,
-  "susutan_maks": 49.9502,
+  "susutan_maks": 49.9546,
   "susutan_klci": 35.6409,
-  "jumlah_kos_rm": 20837.0,
+  "jumlah_kos_rm": 20833.0,
   "kadar_menang": 42.3208,
-  "purata_bersih": 0.0578,
+  "purata_bersih": 0.0579,
   "purata_kasar": 1.0038,
-  "had_bawah_95": -0.5555,
+  "had_bawah_95": -0.5554,
   "purata_tanpa_5_terbaik": -0.0824,
   "sebab_keluar": {
    "henti": 381,
@@ -68,7 +68,7 @@
   },
   "pulangan_melampau": [],
   "rawak_bilangan": 300,
-  "rawak_cagr_median": -12.2225,
+  "rawak_cagr_median": -12.1881,
   "persentil_lawan_rawak": 100.0,
   "tahunan": {
    "2016": -21.8,
@@ -76,7 +76,7 @@
    "2018": 4.6,
    "2019": 38.1,
    "2020": 21.7,
-   "2021": -14.9,
+   "2021": -14.8,
    "2022": -26.3
   }
  },
@@ -85,19 +85,19 @@
   "hingga": "2026-12-31",
   "dagangan": 479,
   "modal_akhir_rm": 21488.0,
-  "cagr": -3.7216,
+  "cagr": -3.721,
   "cagr_tanpa_kos": 18.2705,
   "cagr_slippage_berganda": -15.3005,
   "cagr_klci": 2.0948,
   "cagr_purata_saham": 8.8651,
-  "susutan_maks": 44.7714,
+  "susutan_maks": 44.7685,
   "susutan_klci": 16.572,
-  "jumlah_kos_rm": 11832.0,
+  "jumlah_kos_rm": 11833.0,
   "kadar_menang": 44.6764,
   "purata_bersih": -0.035,
   "purata_kasar": 0.9018,
   "had_bawah_95": -0.7853,
-  "purata_tanpa_5_terbaik": -0.3013,
+  "purata_tanpa_5_terbaik": -0.3014,
   "sebab_keluar": {
    "henti": 200,
    "tamat": 185,
@@ -113,7 +113,7 @@
    }
   ],
   "rawak_bilangan": 300,
-  "rawak_cagr_median": -12.2737,
+  "rawak_cagr_median": -12.2675,
   "persentil_lawan_rawak": 94.3333,
   "tahunan": {
    "2023": 21.8,
@@ -124,33 +124,33 @@
  },
  "ic_pembangunan": {
   "mom10": {
-   "ic": -0.0012,
-   "t": -0.1351,
+   "ic": -0.0013,
+   "t": -0.145,
    "n": 345
   },
   "trend_ema": {
-   "ic": 0.0289,
-   "t": 2.7307,
+   "ic": 0.029,
+   "t": 2.7326,
    "n": 345
   },
   "macd_cerun": {
-   "ic": -0.0258,
-   "t": -2.9979,
+   "ic": -0.0259,
+   "t": -3.0073,
    "n": 345
   },
   "rsi14": {
    "ic": 0.0065,
-   "t": 0.6892,
+   "t": 0.6893,
    "n": 345
   },
   "tembus20": {
-   "ic": -0.0008,
-   "t": -0.0926,
+   "ic": -0.001,
+   "t": -0.1173,
    "n": 345
   },
   "vol_trend": {
    "ic": 0.0097,
-   "t": 1.5104,
+   "t": 1.5103,
    "n": 345
   }
  },

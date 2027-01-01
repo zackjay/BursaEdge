@@ -2,7 +2,7 @@
 
 **Keputusan: TIDAK LULUS**
 
-Dijana 2027-01-01 15:52 MYT daripada 120 saham (Yahoo Finance).
+Dijana 2027-01-01 15:57 MYT daripada 120 saham (Yahoo Finance).
 
 | | Data pembangunan | Data simpanan |
 |---|---|---|
@@ -12,14 +12,14 @@ Dijana 2027-01-01 15:52 MYT daripada 120 saham (Yahoo Finance).
 | Pulangan tahunan tanpa kos | +22.83% | +18.27% |
 | KLCI (tanpa dividen) | -1.43% | +2.09% |
 | Purata saham yang sama (dengan dividen) | +8.29% | +8.87% |
-| Median portfolio rawak | -12.22% | -12.27% |
+| Median portfolio rawak | -12.19% | -12.27% |
 | Mengatasi portfolio rawak | 100% | 94% |
 | Kadar menang | 42% | 45% |
 | Purata bersih setiap dagangan | +0.06% | -0.04% |
 | Had bawah 95% purata itu | -0.56% | -0.79% |
 | Susutan maksimum | 50.0% | 44.8% |
-| Jumlah kos | RM20,837 | RM11,832 |
-| Modal akhir (mula RM25,000) | RM23,202 | RM21,488 |
+| Jumlah kos | RM20,833 | RM11,833 |
+| Modal akhir (mula RM25,000) | RM23,205 | RM21,488 |
 
 ## Syarat lulus (ditetapkan sebelum ujian, dinilai pada data simpanan)
 
@@ -42,7 +42,7 @@ Dijana 2027-01-01 15:52 MYT daripada 120 saham (Yahoo Finance).
 | 2018 | +4.6% |
 | 2019 | +38.1% |
 | 2020 | +21.7% |
-| 2021 | -14.9% |
+| 2021 | -14.8% |
 | 2022 | -26.3% |
 | 2023 | +21.8% |
 | 2024 | +12.8% |
@@ -55,11 +55,11 @@ IC positif bermaksud nilai tinggi diikuti harga naik. Nilai t di bawah 2 tidak d
 
 | Faktor | IC | t |
 |---|---|---|
-| mom10 | -0.0012 | -0.1 |
-| trend_ema | +0.0289 | +2.7 |
-| macd_cerun | -0.0258 | -3.0 |
+| mom10 | -0.0013 | -0.1 |
+| trend_ema | +0.0290 | +2.7 |
+| macd_cerun | -0.0259 | -3.0 |
 | rsi14 | +0.0065 | +0.7 |
-| tembus20 | -0.0008 | -0.1 |
+| tembus20 | -0.0010 | -0.1 |
 | vol_trend | +0.0097 | +1.5 |
 
 ## Had ujian ini
