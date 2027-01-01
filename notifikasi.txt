@@ -1,0 +1,10 @@
+                android.title=String ([UJIAN] BursaEdge · 5 saham perlu dijual hari ini — sebelum 4:45 ptg)
+                android.text=String (Harga tutup Kha 31 Dis (harga langsung belum diterima) — semak harga dalam app
+                android.bigText=String (Harga tutup Kha 31 Dis (harga langsung belum diterima) — semak harga dalam app
+                android.title=String ([UJIAN] BursaEdge · Ringkasan pagi hari ini: 5 beli, 5 jual)
+                android.text=String (Data terkini: harga tutup Kha 31 Dis (analisa terkini)
+                android.bigText=String (Data terkini: harga tutup Kha 31 Dis (analisa terkini)
+                android.title=String (Serial console enabled)
+                android.text=String (Performance is impacted. To disable, check bootloader.)
+                android.title=String (Configure AT Translated Set 2 keyboard)
+                android.text=String (Tap to select language and layout)
