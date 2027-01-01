@@ -1,0 +1,52 @@
+name: Ujian Balik
+
+# Menguji strategi mingguan dengan kos sebenar dan data bertahun-tahun.
+# Tidak menyentuh data/ atau app. Keputusan: ujian_balik/LAPORAN.md
+on:
+  workflow_dispatch:
+  push:
+    branches: ['backtest-**']
+    paths:
+      - 'engine/**'
+      - 'ujian_balik/strategi_mingguan.json'
+      - '.github/workflows/uji-balik.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uji-balik
+  cancel-in-progress: true
+
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: engine/requirements.txt
+
+      - run: pip install -r engine/requirements.txt pytest
+
+      - name: Ujian automatik
+        run: python -m pytest engine/ujian -q
+
+      - name: Ujian balik dengan data Yahoo Finance
+        working-directory: engine
+        run: |
+          python -m bursaedge.ujian_balik --keluar ../ujian_balik
+          cat ../ujian_balik/LAPORAN.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Simpan laporan ke cawangan ini
+        run: |
+          git config user.name "bursaedge-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ujian_balik
+          git diff --cached --quiet && exit 0
+          git commit -m "Laporan ujian balik [skip ci]"
+          git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"

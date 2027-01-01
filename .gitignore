@@ -10,3 +10,4 @@ keluaran/
 *.apk
 .DS_Store
 carta_keluar/
+.pytest_cache/
